@@ -1,0 +1,176 @@
+/* =========================================================
+   layout.css — โครงแอป Mobile First (แนวน่ารัก โทนเขียวน้ำตาล)
+   ========================================================= */
+.app-shell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 480px;
+  min-height: 100dvh;
+  margin: 0 auto;
+  background: var(--bg);
+}
+
+.app { display: flex; flex-direction: column; flex: 1; }
+
+/* ---------- Header ---------- */
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(250, 247, 242, .95);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+  padding-top: var(--safe-t);
+}
+
+.app-header__row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px 10px;
+}
+
+.app-header__titles { flex: 1; min-width: 0; }
+
+.app-header__eyebrow {
+  font-family: var(--font-display);
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .05em;
+  color: var(--brown-600);
+  text-transform: uppercase;
+}
+
+.app-header__title {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0;
+  color: var(--ink-900);
+  overflow-wrap: break-word;
+}
+.app-header__title:focus { outline: none; }
+
+.app-header__aside {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+
+.app-header__back { flex: none; }
+
+/* ---------- แถบแจ้งว่าเป็นข้อมูลจำลอง (สไตล์ป้ายริบบิ้นน่ารัก นวลตา) ---------- */
+.sim-banner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 16px;
+  background: linear-gradient(90deg, #fef8ee, #faf2e4);
+  border-top: 1px dashed rgba(156, 93, 21, .2);
+  border-bottom: 1px solid rgba(156, 93, 21, .08);
+  color: var(--brown-700);
+  font-size: .73rem;
+  line-height: 1.4;
+}
+.sim-banner .icon { width: 15px; height: 15px; color: var(--warn-700); }
+.sim-banner strong { font-weight: 700; color: var(--brown-800); }
+
+/* ---------- Main ---------- */
+.app-main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+  padding: 16px 16px calc(var(--nav-h) + var(--safe-b) + 26px);
+  animation: page-in .22s cubic-bezier(.16, 1, .3, 1) both;
+}
+.app-main:focus { outline: none; }
+
+.app-main--plain {
+  padding-bottom: calc(32px + var(--safe-b));
+}
+
+@keyframes page-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* ---------- Bottom Navigation ---------- */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 30;
+  width: 100%;
+  max-width: 480px;
+  padding-bottom: var(--safe-b);
+  background: rgba(255, 255, 255, .97);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1px solid var(--line);
+  box-shadow: 0 -10px 30px -16px rgba(78, 55, 38, .12);
+}
+
+.bottom-nav ul {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  height: var(--nav-h);
+}
+
+.bottom-nav--admin ul {
+  grid-template-columns: repeat(5, 1fr);
+}
+
+.nav-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 100%;
+  border-radius: 0;
+  color: var(--ink-500);
+  font-family: var(--font-heading);
+  font-size: .74rem;
+  font-weight: 500;
+  transition: color .18s ease, transform .12s ease;
+}
+.nav-item .icon { width: 23px; height: 23px; stroke-width: 1.9; }
+
+.nav-item.is-active {
+  color: var(--brand-700);
+  font-weight: 800;
+}
+.nav-item.is-active::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 32px;
+  height: 4px;
+  border-radius: 0 0 999px 999px;
+  background: linear-gradient(90deg, var(--brand-500), var(--brand-600));
+}
+
+.nav-item:active { transform: scale(.95); }
+.nav-item.is-soon { opacity: .42; }
+.nav-item:not(.is-soon):hover { color: var(--brand-600); }
+
+/* ---------- Breakpoints ---------- */
+@media (min-width: 768px) {
+  .app-shell {
+    max-width: 720px;
+    border-inline: 1px solid var(--line);
+    box-shadow: 0 25px 70px -35px rgba(78, 55, 38, .18);
+  }
+  .bottom-nav { max-width: 720px; border-inline: 1px solid var(--line); }
+  .app-header__row { padding: 14px 22px 12px; }
+  .sim-banner { padding-inline: 22px; }
+  .app-main { padding: 20px 22px calc(var(--nav-h) + var(--safe-b) + 32px); gap: 18px; }
+}

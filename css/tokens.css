@@ -1,0 +1,74 @@
+/* =========================================================
+   tokens.css — Design Tokens
+   ธีม: แนวน่ารัก อบอุ่น โทนเขียวมัทฉะ & น้ำตาลกาแฟ/ไม้ (Matcha & Warm Wood / Cozy Earthy)
+   ========================================================= */
+:root {
+  color-scheme: light;
+
+  /* Brand Greens (Matcha / Sage / Forest Green) */
+  --brand-50:  #f3f7f3;  /* ครีมมัทฉะอ่อนละมุน */
+  --brand-100: #e2ede3;  /* มัทฉะพาสเทล */
+  --brand-200: #c6dcce;
+  --brand-400: #71a681;
+  --brand-500: #548b65;  /* สีเขียวใบไม้น่ารักสดใส */
+  --brand-600: #417351;  /* เขียวมัทฉะหลัก */
+  --brand-700: #335c40;  /* เขียวฟอเรสต์เข้ม อบอุ่น */
+  --brand-800: #264630;
+
+  /* Warm Browns (Mocha / Cocoa / Caramel / Wood) */
+  --brown-50:  #faf6f2;  /* ฟองนมอุ่น นวลตา */
+  --brown-100: #f4eae0;  /* นมข้าวโอ๊ต / บิสกิตอ่อน */
+  --brown-200: #e6d3c3;  /* ชานม / ลาเต้ */
+  --brown-300: #d4b8a2;
+  --brown-400: #ba967a;
+  --brown-500: #9e7150;  /* น้ำตาลคาราเมลอบอุ่น */
+  --brown-600: #845535;  /* น้ำตาลมอคค่า */
+  --brown-700: #693f24;  /* น้ำตาลช็อกโกแลต/เนื้อไม้ */
+  --brown-800: #4f2d18;
+
+  /* Neutral (Warm Cozy Ink & Cream Surfaces) */
+  --ink-900:   #2e2621;  /* สีตัวหนังสือเอสเปรสโซเข้ม สบายตากว่าดำล้วน */
+  --ink-700:   #4e423a;  /* สีตัวหนังสือรอง โทนช็อกโกแลต */
+  --ink-500:   #7d6e64;  /* สีเทาอมน้ำตาลนวล */
+  --ink-400:   #a8998e;  /* สีกากีอ่อน */
+  --line:      #e9ded4;  /* เส้นขอบสีลัตเต้อ่อน ไม่กระด้าง */
+  --line-subtle: #f3ece4;
+  --bg:        #faf7f2;  /* พื้นหลังสีครีมวนิลา/คอตตอน อบอุ่น น่ารัก */
+  --surface:   #ffffff;  /* การ์ดสีขาวบริสุทธิ์ */
+  --surface-2: #f7f2eb;  /* พื้นหลังกล่องรอง นวลตา */
+  --surface-3: #efe7dc;  /* กล่องเน้นโทนอัลมอนด์ */
+
+  /* Semantic (Pastel Cute Semantics) */
+  --ok-600:     #2e7039; /* เขียวใบโคลเวอร์สดใส */
+  --ok-bg:      #eaf5ec;
+  --warn-700:   #9c5d15; /* น้ำตาลน้ำผึ้ง / คาราเมล */
+  --warn-bg:    #fdf4e7;
+  --danger-600: #ab3b3b; /* แดงเบอร์รี่ละมุน ไม่แสบตา */
+  --danger-bg:  #fcefee;
+
+  /* Shape (รูปทรงโค้งมน น่ารัก เป็นมิตร) */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius:    18px;    /* เพิ่มความโค้งมนให้การ์ดดูน่ารัก นุ่มนวล */
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 999px; /* เม็ดแคปซูลสำหรับ Badge และปุ่มน่ารัก */
+
+  /* Shadows (เงาฟุ้งนุ่มโทนน้ำตาลอุ่น ออร์แกนิก) */
+  --shadow-sm: 0 2px 8px rgba(78, 55, 38, .06), 0 1px 3px rgba(78, 55, 38, .04);
+  --shadow-md: 0 12px 30px -12px rgba(78, 55, 38, .15);
+  --shadow-cute: 0 10px 22px -8px rgba(65, 115, 81, .28);
+  --shadow-brown: 0 10px 22px -8px rgba(132, 85, 53, .28);
+
+  /* Sizing */
+  --tap: 46px;          /* ขนาดสัมผัสกดง่าย พอดีนิ้ว */
+  --nav-h: 68px;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-t: env(safe-area-inset-top, 0px);
+
+  /* Typography (ฟอนต์มาตรฐานสูงสุดสำหรับความสบายตาและการอ่านง่าย: Prompt & IBM Plex Sans Thai) */
+  --font-display: "Prompt", "IBM Plex Sans Thai", "Kanit", sans-serif;
+  --font-heading: "Prompt", "IBM Plex Sans Thai", "Kanit", sans-serif;
+  --font: "Prompt", "IBM Plex Sans Thai", "Kanit", "Noto Sans Thai", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --mono: "Cascadia Code", "Consolas", "SFMono-Regular", ui-monospace, monospace;
+}
